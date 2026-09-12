@@ -1,4 +1,4 @@
-Welcome to the Balerion wiki!
+Welcome to the wiki!
 
 This bot is intended as a collaborative educational project between members of the CS Study Group discord guild and is an educational opportunity for those new to python or programming in general, however, I am its primary author and host the bot. 
 
